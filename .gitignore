@@ -1,0 +1,9 @@
+*.env
+.env
+data/vector_store/
+Data/pdf/
+.venv/
+venv/
+__pycache__/
+*.pyc
+uv.lock
